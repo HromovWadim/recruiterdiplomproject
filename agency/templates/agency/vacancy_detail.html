@@ -1,0 +1,63 @@
+
+{% extends 'agency/base.html' %}{% load static %}
+
+{% block content %}
+<section class="vacancy-detail pt-80 pb-50">
+    <div class="container">
+        <div class="row">
+            <!-- Левая колонка: Описание -->
+            <div class="col-lg-8 mb-4">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="{% url 'list_vac' %}">Всі вакансії</a></li>
+                        <li class="breadcrumb-item active">{{ vacancy.title }}</li>
+                    </ol>
+                </nav>
+                
+                <h1 style="color: #0a1931; font-weight: 700;">{{ vacancy.title }}</h1>
+                <p class="text-muted"><i class="bi bi-geo-alt-fill text-danger"></i> {{ vacancy.location }}</p>
+                <hr>
+                
+                <h5 class="fw-bold">Опис вакансії:</h5>
+                <p style="white-space: pre-line;">{{ vacancy.description }}</p>
+                
+                {% if vacancy.company_info %}
+                <h5 class="fw-bold mt-4">Про роботодавця:</h5>
+                <p>{{ vacancy.company_info }}</p>
+                {% endif %}
+            </div>
+
+            <!-- Правая колонка: Форма отклика -->
+            <div class="col-lg-4">
+                <div class="card shadow-sm border-0" style="border-radius: 12px; position: sticky; top: 20px;">
+                    <div class="card-body p-4">
+                        <h4 class="card-title text-center mb-4" style="color: #0a1931;">Відгукнутися</h4>
+                        
+                        {% if messages %}
+                            {% for message in messages %}
+                                <div class="alert alert-success small">{{ message }}</div>
+                            {% endfor %}
+                        {% endif %}
+
+                        <form method="POST">
+                            {% csrf_token %}
+                            {% for field in form %}
+                                <div class="mb-3">
+                                    <label class="form-label small fw-bold">{{ field.label }}</label>
+                                    {{ field }}
+                                    {% if field.errors %}
+                                        <div class="text-danger small">{{ field.errors }}</div>
+                                    {% endif %}
+                                </div>
+                            {% endfor %}
+                            <button type="submit" class="btn btn-primary w-100 py-2" style="background-color: #0a1931; border: none; border-radius: 8px;">
+                                Надіслати заявку
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

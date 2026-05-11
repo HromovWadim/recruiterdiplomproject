@@ -1,0 +1,201 @@
+/*========================================================================
+
+	/*========================================================================
+
+    Template Name: International Recruitment Agency Professional Template
+    Author: [ТВОЕ ИМЯ]
+    Description: Diploma Project - Rebranding from Logistics to Recruitment
+
+========================================================================*/
+
+/*----------------------------------
+
+	Table of contents
+
+	01. Common
+	02. Header
+	03. Slider
+	04. Feature
+	05. Service
+	06. About Us
+	07. Counter area
+	08. Blog
+	09. Call to action
+	10. Pricing
+	11. Testimonial
+	12. Partner
+	13. Contact
+	14. Footer
+	15. Inner page title
+	16. Team
+	17. Faq
+	18. Portfolio
+	19. 404 page
+	20. Privacy policy
+
+----------------------------------*/
+
+/* Theme Font Use */
+@import url("https://googleapis.com");
+
+/* ===================================
+	01. Common
+=================================== */
+::selection {
+    background-color: #0a1931; /* Твой новый синий */
+    color: #fff;
+}
+
+::-moz-selection {
+    background-color: #0a1931;
+    color: #fff;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    color: #333333; /* Сделал текст темнее для лучшей читаемости */
+    letter-spacing: 0.2px;
+    background-color: #ffffff; /* Светлый фон вместо черного для бизнеса */
+}
+
+.theme-bg-light {
+    background-color: #1D4DDC;
+}
+
+.theme-bg-dark {
+    background-color: #0a1931; /* Темно-синий фон секций */
+}
+
+a {
+    letter-spacing: 0.5px;
+}
+
+p, li {
+    line-height: 26px;
+    color: #555555;
+    font-family: "Roboto", sans-serif;
+}
+
+strong {
+    font-weight: 900;
+    letter-spacing: 0.7px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0px;
+    color: #0a1931; /* Заголовки теперь синие */
+    padding: 0px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    font-family: "Roboto", sans-serif;
+}
+
+h1 { font-size: 60px; font-weight: 700; }
+h2 { font-size: 36px; font-weight: 700; }
+h3 { font-size: 26px; font-weight: 700; }
+h4 { font-size: 24px; font-weight: 700; }
+h5 { font-size: 18px; font-weight: 700; }
+h6 { font-size: 16px; font-weight: 700; }
+
+ul, ol, li {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* --- Top Scroll --- */
+.scroll-top {
+    display: none;
+    position: fixed;
+    bottom: 8px;
+    text-align: center;
+    right: 2%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 12px;
+    color: #fff;
+    background-color: #0a1931; /* Кнопка вверх теперь синяя */
+    text-decoration: none;
+    border-radius: 100%;
+    z-index: 999;
+}
+
+.scroll-top:hover {
+    background-color: #18325e; /* Эффект при наведении */
+    color: #fff !important;
+}
+
+/* --- Buttons --- */
+.btn-style-1 {
+    background-color: #0a1931; /* Главная кнопка синяя */
+    color: #fff;
+    border: 0;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-style-1:hover {
+    background-color: #18325e;
+    color: #fff;
+}
+
+.btn-style-3 {
+    color: #0a1931;
+    border-bottom: 1px solid rgba(10, 25, 49, 0.2);
+}
+
+/* --- section title --- */
+.section-title h2 {
+    font-weight: 600;
+    color: #0a1931;
+}
+
+.section-title .border-title {
+    background-color: #0a1931; /* Линия под заголовком */
+}
+
+/* ===================================
+	02. Header
+=================================== */
+.header-lover {
+    padding: 10px 0px;
+    background-color: rgba(10, 25, 49, 0.9); /* Полупрозрачный синий фон шапки */
+}
+
+.header-lover .navbar .nav-item .nav-link {
+    color: #fff;
+}
+
+.header-lover .navbar .nav-item .nav-link:hover,
+.header-lover .navbar .nav-item .nav-link.active {
+    color: #7da0ff; /* Цвет активного пункта меню (светло-голубой) */
+}
+
+.header .dropdown-menu {
+    border-top: 3px solid #0a1931;
+}
+
+.header .dropdown-menu .dropdown-item:hover {
+    background-color: #0a1931;
+    color: #fff;
+}
+
+/* Navbar Toogle (Mobile) */
+.navbar-toggler {
+    background-color: #0a1931;
+}

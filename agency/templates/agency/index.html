@@ -1,0 +1,125 @@
+
+{% extends 'agency/base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- HERO SECTION -->
+<section class="hero-section text-white" style="position: relative; background: #0a1931; padding: 120px 0; overflow: hidden;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+        background: linear-gradient(rgba(10, 25, 49, 0.65), rgba(10, 25, 49, 0.65)),
+                    url('/media/uploads/about.jpg') no-repeat center center;
+        background-size: cover; z-index: 1;"></div>
+
+    <div class="container text-center" style="position: relative; z-index: 2;">
+        <h1 class="display-3 fw-bold mb-4">Знайдіть роботу своєї мрії</h1>
+        <p class="lead mb-5">Ми об'єднуємо найкращі таланти з провідними компаніями світу</p>
+        <a href="{% url 'list_vac' %}" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold shadow-lg" style="color: #007bff;">
+            Переглянути вакансії
+        </a>
+    </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+<section class="py-5 bg-white">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5" style="color: #0a1931;">Наші переваги</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center shadow-sm border-0" style="border-radius: 20px;">
+                    <div class="mb-3"><i class="bi bi-shield-check display-4 text-primary"></i></div>
+                    <h4 class="fw-bold">Перевірені роботодавці</h4>
+                    <p class="text-muted">Гарантія безпеки та стабільності кожної вакансії.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center shadow-sm border-0" style="border-radius: 20px;">
+                    <div class="mb-3"><i class="bi bi-lightning-charge display-4 text-primary"></i></div>
+                    <h4 class="fw-bold">Швидкий відгук</h4>
+                    <p class="text-muted">Розгляд вашої кандидатури протягом 24 годин.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center shadow-sm border-0" style="border-radius: 20px;">
+                    <div class="mb-3"><i class="bi bi-chat-dots display-4 text-primary"></i></div>
+                    <h4 class="fw-bold">Консультації</h4>
+                    <p class="text-muted">Допомога у складанні резюме та підготовці до співбесіди.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- О НАС -->
+<section id="about" class="py-5" style="background-color: #f8f9fa;">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Текстовый блок -->
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="fw-bold mb-4" style="color: #0a1931;">Про наше агентство</h2>
+                <p class="lead" style="color: #0d6efd; font-weight: 500;">«Recruit Pro» — ваш надійний партнер у світі міжнародного працевлаштування.</p>
+                <p class="text-muted" style="line-height: 1.8;">
+                    Ми спеціалізуємося на підборі кваліфікованого персоналу для провідних компаній Європи.
+                    Ми беремо на себе перевірку роботодавців та юридичну підтримку на всіх етапах.
+                </p>
+                <ul class="list-unstyled mt-3">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Тільки офіційне працевлаштування</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Перевірені вакансії в ЄС та світі</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Повний супровід кандидата</li>
+                </ul>
+            </div>
+            <!-- Визуальный блок -->
+            <div class="col-lg-6 text-center">
+                <div class="p-5 shadow-lg bg-white" style="border-radius: 30px; border: 1px solid #dee2e6;">
+                    <img src="{% static 'img/logo.png' %}" alt="Recruit Pro" class="img-fluid mb-4" style="max-height: 100px;">
+                    <h3 class="fw-bold" style="color: #0a1931;">Recruit Pro</h3>
+                    <p class="text-muted text-uppercase small fw-bold" style="letter-spacing: 3px;">International Agency</p>
+                    <hr class="mx-auto" style="width: 50px; height: 3px; background-color: #0d6efd; opacity: 1;">
+                    <div class="mt-4">
+                        <i class="bi bi-globe2 display-4 text-muted"></i>
+                        <p class="mt-2 fw-bold text-uppercase small" style="color: #0a1931;">Global Network</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- РАБОТОДАТЕЛЯМ -->
+<section id="employers" class="py-5 bg-dark text-white text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Партнерство для роботодавців</h2>
+        <p class="lead mb-4">Допомагаємо знайти кращих спеціалістів для вашого бізнесу по всьому світу.</p>
+        <button type="button" class="btn btn-outline-light rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#contactModal">
+    Зв'язатися з нами
+</button>
+        <div class="modal fade" id="contactModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-dark" style="border-radius: 20px;">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold">Заявка для роботодавця</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form action="{% url 'employer_request' %}" method="post">
+  {% csrf_token %}
+  <div class="mb-3">
+    <label class="form-label">Ваше ім'я / Компанія</label>
+    <input type="text" name="company_name" class="form-control" required placeholder="Назва компанії">
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" name="email" class="form-control" required placeholder="example@mail.com">
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Повідомлення</label>
+    <textarea name="message" class="form-control" rows="3" required placeholder="Яких спеціалістів ви шукаєте?"></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary w-100 rounded-pill">Надіслати запит</button>
+</form>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+</section>
+{% endblock %}
